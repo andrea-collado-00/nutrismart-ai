@@ -1,0 +1,10 @@
+node_modules/
+dist/
+.env*
+*.local
+*.log
+*.zip
+*.csv
+*.pem
+.vscode/
+.DS_Store
